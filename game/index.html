@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Button &amp; Broom — Championship Curling: 4 Ends, 16 Stones, One Hammer</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main id="wrap">
+<canvas id="ice" width="1280" height="720" aria-label="Button and Broom curling game"></canvas>
+<div id="bar">
+<button id="throwBtn">🥌 THROW&nbsp; (Enter)</button>
+<button data-shot="guard">1 · Guard weight</button>
+<button data-shot="draw">2 · Draw weight</button>
+<button data-shot="takeout">3 · Take-out weight</button>
+<button id="endsBtn">Ends: 4 ⇄ 8</button>
+<button id="newBtn">New match (N)</button>
+<button id="soundBtn">Sound: on (M)</button>
+<span id="hint">Mouse aims · wheel / ↑↓ sets weight · A/D sets curl · scrub mouse or hold SPACE to sweep</span>
+</div></main>
+<script type="module" src="src/game.js"></script>
+</body></html>
